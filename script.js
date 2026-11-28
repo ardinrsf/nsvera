@@ -10,7 +10,7 @@ const STUDIO = "NASYVERA LABEL";
 /* Lokasi peta: ganti dengan alamat lengkap studio atau nama tempat di Google Maps */
 const MAP_QUERY = "Nasyvera.id, -7.8528568, 110.3818977";
 const IMG = {
-  "batik": "Images/p1.jpeg",
+  "batik": "images/p1.jpeg",
   "gamis": "images/p.jpeg",
   "kebaya": "images/kebaya modern.jpeg",
   "n1": "images/p3.jpeg",
